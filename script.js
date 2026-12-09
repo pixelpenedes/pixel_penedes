@@ -239,6 +239,7 @@
       collab_alt4: "Escola Les Fonts, Gelida",
       collab_alt5: "Consorci Sanitari Alt Penedès-Garraf",
       collab_alt6: "Ajuntament de Martorell",
+      collab_alt7: "Ajuntament de Vilafranca del Penedès",
 
       b2b_banner_eyebrow: "Per a empreses",
       b2b_banner_title: "Ofereix aquest benefici als empleats de la teva empresa",
@@ -984,6 +985,7 @@
       collab_alt4: "Escuela Les Fonts, Gelida",
       collab_alt5: "Consorci Sanitari Alt Penedès-Garraf",
       collab_alt6: "Ayuntamiento de Martorell",
+      collab_alt7: "Ayuntamiento de Vilafranca del Penedès",
 
       b2b_banner_eyebrow: "Para empresas",
       b2b_banner_title: "Ofrece este beneficio a los empleados de tu empresa",

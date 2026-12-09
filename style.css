@@ -849,6 +849,7 @@ h1.hero-title{ max-width:16ch; margin-left:auto; margin-right:auto; color:var(--
 .accred-row--partners img.partner-les-fonts{ height:80px; }
 .accred-row--partners img.partner-consorci{ height:72px; }
 .accred-row--partners img.partner-martorell{ height:100px; }
+.accred-row--partners img.partner-ajuntament-vilafranca{ height:76px; }
 
 /* --- Hero de la home: dues siluetes petites de comandament, difuminades, a cada costat del text ---
    Decoratives (no porten text): ocupen les bandes blanques laterals del títol i amb poca
@@ -1180,6 +1181,7 @@ a.lang-btn{ text-decoration:none; display:inline-block; }
   .accred-row--partners img.partner-les-fonts{ height:60px; }
   .accred-row--partners img.partner-consorci{ height:54px; }
   .accred-row--partners img.partner-martorell{ height:76px; }
+  .accred-row--partners img.partner-ajuntament-vilafranca{ height:58px; }
   .how-highlight{ margin-top:56px; }
 }
 
