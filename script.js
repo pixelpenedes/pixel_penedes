@@ -204,6 +204,11 @@
       contact2_link: "Escriu-nos per WhatsApp →",
       contact3_title: "Correu electrònic",
       contact3_link: "Envia un correu →",
+      contact4_title: "Horari",
+      contact4_days: "De dilluns a divendres",
+      contact4_hours: "De 10 h a 13 h i de 17 h a 20 h",
+      contact5_title: "Segueix-nos",
+      footer_social_aria: "Xarxes socials",
 
       footer_logo_alt: "Pixel Penedès - Acadèmia de tecnologia per a nens i joves",
       footer_rights: "Pixel Penedès. Tots els drets reservats.",
@@ -952,6 +957,11 @@
       contact2_link: "Escríbenos por WhatsApp →",
       contact3_title: "Correo electrónico",
       contact3_link: "Envía un correo →",
+      contact4_title: "Horario",
+      contact4_days: "De lunes a viernes",
+      contact4_hours: "De 10 h a 13 h y de 17 h a 20 h",
+      contact5_title: "Síguenos",
+      footer_social_aria: "Redes sociales",
 
       footer_logo_alt: "Pixel Penedès - Academia de tecnología para niños y jóvenes",
       footer_rights: "Pixel Penedès. Todos los derechos reservados.",

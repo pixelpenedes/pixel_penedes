@@ -618,6 +618,8 @@ h1.hero-title{ max-width:16ch; margin-left:auto; margin-right:auto; color:var(--
   text-decoration:none;
 }
 .contact-link:hover{ text-decoration:underline; text-underline-offset:3px; }
+.contact-card--wide{ grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:24px 72px; }
+.contact-social{ display:flex; flex-wrap:wrap; gap:0 22px; }
 
 /* =========================================================
    Footer
@@ -724,6 +726,7 @@ h1.hero-title{ max-width:16ch; margin-left:auto; margin-right:auto; color:var(--
 .footer-links{ display:flex; flex-wrap:wrap; gap:8px 22px; }
 .footer-links a{ font-size:0.85rem; color:var(--text-on-dark); text-decoration:none; }
 .footer-links a:hover{ color:#fff; text-decoration:underline; text-underline-offset:3px; }
+.footer-social{ flex-basis:100%; }
 
 /* --- Botons amb text llarg (permeten salt de línia) --- */
 .btn-wrap{ white-space:normal; text-align:center; line-height:1.25; }
