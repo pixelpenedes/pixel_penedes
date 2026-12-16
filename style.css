@@ -1216,3 +1216,11 @@ a.lang-btn{ text-decoration:none; display:inline-block; }
 
 /* Foto vertical de la pagina escola: amplada limitada perque no superi gaire el text */
 .feature-media--compact img{ display:block; max-width:400px; margin:0 auto; }
+
+/* Mòbil: cartells del campus més petits perquè el títol pugi; en tocar-los s'amplien */
+@media (max-width: 600px){
+  .nadal-posters{ max-width:230px; margin:0 auto; }
+  .nadal-poster{ --grow:1.8; }
+  .nadal-poster:nth-child(1){ transform-origin:left center; }
+  .nadal-poster:nth-child(2){ transform-origin:right center; }
+}

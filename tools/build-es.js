@@ -18,7 +18,7 @@ const BASE = "https://pixelpenedes.com";
 /* Pàgines: la versió catalana és la font; la castellana es genera. */
 const ROUTES = [
   { ca: "index.html", es: "es/index.html", caUrl: "/", esUrl: "/es/" },
-  { ca: "empresas.html", es: "es/empresas.html", caUrl: "/empresas.html", esUrl: "/es/empresas.html" },
+  { ca: "empresas.html", es: "es/empresas.html", caUrl: "/empresas", esUrl: "/es/empresas" },
   {
     ca: "programacio-nens-vilafranca/index.html",
     es: "es/programacion-ninos-vilafranca/index.html",
