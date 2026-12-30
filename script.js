@@ -37,12 +37,11 @@
       hero_point2: "Projectes propis, no fitxes",
       hero_point3: "Classe de prova sense compromís",
       hero_point4: "Classes setmanals de 90 minuts",
-      nadal_badge: "Novetat",
-      nadal_title: "Campus de Nadal",
-      nadal_caption: "Programació, disseny de videojocs i 3D · de 6 a 15 anys · 22, 23, 24, 28, 29 i 30 de desembre · de 9.30h a 13h",
-      nadal_cta: "Inscriu-te ara",
-      nadal_img1_alt: "Cartell del Campus de Nadal: programació, disseny de videojocs i 3D, de 6 a 15 anys. 22, 23, 24, 28, 29 i 30 de desembre, de 9.30h a 13h, carrer Puigmoltó 5, WhatsApp 633 454 159",
-      nadal_img2_alt: "Cartell Què farem?: disseny de personatges i escenaris, programació de moviments i funcions del joc, creació, impressió i postprocessat de figures 3D, programació amb Minecraft i creació de jocs amb Roblox Studio",
+      sorteig_badge: "Novetat",
+      sorteig_title: "Sorteig",
+      sorteig_caption: "Estrenem les figures 3D personalitzades i en sortegem una! El teu fill/a, mascota o parella, pintat a mà. Segueix-nos a Instagram i supera 3 reptes a l'acadèmia per aconseguir més números. Fins al 7 de gener.",
+      sorteig_cta: "Vull participar",
+      sorteig_img_alt: "Cartell del sorteig: la teva mascota, fill/a o parella convertit en figura 3D pintada a mà. Participa fins al 7 de gener; número guanyador segons el sorteig de l'ONCE del 8 de gener.",
 
       mode_presencial_label: "Presencial",
       mode_presencial_sub: "A l'acadèmia de Vilafranca",
@@ -790,12 +789,11 @@
       hero_point2: "Proyectos propios, no fichas",
       hero_point3: "Clase de prueba sin compromiso",
       hero_point4: "Clases semanales de 90 minutos",
-      nadal_badge: "Novedad",
-      nadal_title: "Campus de Navidad",
-      nadal_caption: "Programación, diseño de videojuegos y 3D · de 6 a 15 años · 22, 23, 24, 28, 29 y 30 de diciembre · de 9.30h a 13h",
-      nadal_cta: "Inscríbete ahora",
-      nadal_img1_alt: "Cartel del Campus de Navidad: programación, diseño de videojuegos y 3D, de 6 a 15 años. 22, 23, 24, 28, 29 y 30 de diciembre, de 9.30h a 13h, calle Puigmoltó 5, WhatsApp 633 454 159",
-      nadal_img2_alt: "Cartel ¿Qué haremos?: diseño de personajes y escenarios, programación de movimientos y funciones del juego, creación, impresión y postprocesado de figuras 3D, programación con Minecraft y creación de juegos con Roblox Studio",
+      sorteig_badge: "Novedad",
+      sorteig_title: "Sorteo",
+      sorteig_caption: "¡Estrenamos las figuras 3D personalizadas y sorteamos una! Tu hijo/a, mascota o pareja, pintado a mano. Síguenos en Instagram y supera 3 retos en la academia para conseguir más números. Hasta el 7 de enero.",
+      sorteig_cta: "Quiero participar",
+      sorteig_img_alt: "Cartel del sorteo: tu mascota, hijo/a o pareja convertido en figura 3D pintada a mano. Participa hasta el 7 de enero; número ganador según el sorteo de la ONCE del 8 de enero.",
 
       mode_presencial_label: "Presencial",
       mode_presencial_sub: "En la academia de Vilafranca",
@@ -1592,7 +1590,7 @@
   applyLanguage(document.documentElement.lang === "es" ? "es" : "ca");
 
   /* =========================================================
-     Elements temporals (p. ex. el Campus de Nadal): s'amaguen sols
+     Elements temporals (p. ex. el sorteig): s'amaguen sols
      a partir de la data indicada a data-hide-after (AAAA-MM-DD)
      ========================================================= */
   document.querySelectorAll("[data-hide-after]").forEach(function (el) {
